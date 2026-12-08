@@ -18,3 +18,6 @@ conn.close()
 merged_df = pd.merge(products, shelf_df, on="product_sku", how="left")
 merged_df["detected_count"] = merged_df["detected_count"].fillna(0).astype(int)
 print(merged_df)
+
+
+# khalid was NOT here
